@@ -1,0 +1,134 @@
+{
+  "voice": "Charon",
+  "tts_engine": "kie",
+  "title": [
+    "테슬라 FSD 15 리얼리티 뷰",
+    "GTA6급 초격차, 다 구석행"
+  ],
+  "pronounce": {
+    "FSD 15": "에프에스디 십오",
+    "FSD": "에프에스디",
+    "GTA6": "지티에이 식스",
+    "GTA": "지티에이",
+    "AI4": "에이아이 포",
+    "25배": "이십오 배",
+    "2만 9,900원": "이만 구천구백 원",
+    "BMW": "비엠더블유",
+    "10년": "십 년",
+    "SDV": "에스디브이"
+  },
+  "emph": [],
+  "ctx": {},
+  "scenes": [
+    {
+      "id": 1,
+      "narration": "테슬라가 FSD 15 업데이트로 또 판을 뒤집었어.",
+      "audio": "audio/01.wav"
+    },
+    {
+      "id": 2,
+      "narration": "이번엔 리얼리티 뷰라는 화면이 들어왔거든?",
+      "audio": "audio/02.wav"
+    },
+    {
+      "id": 3,
+      "narration": "차 화면이 진짜 GTA6 게임처럼 바뀌었어.",
+      "audio": "audio/03.wav"
+    },
+    {
+      "id": 4,
+      "narration": "머스크도 GTA 같다고 자랑할 정도야.",
+      "audio": "audio/04.wav"
+    },
+    {
+      "id": 5,
+      "narration": "주변 차, 사람, 신호등까지 실제 모습 그대로 보여.",
+      "audio": "audio/05.wav"
+    },
+    {
+      "id": 6,
+      "narration": "테슬라 말로는 자율주행 안정성도 25배 향상됐대.",
+      "audio": "audio/06.wav"
+    },
+    {
+      "id": 7,
+      "narration": "FSD 쓰는 사람한텐 이걸 무료 업데이트로 넣어 줬어.",
+      "audio": "audio/07.wav"
+    },
+    {
+      "id": 8,
+      "narration": "그럼 현대는 뭘 했냐?",
+      "audio": "audio/08.wav"
+    },
+    {
+      "id": 9,
+      "narration": "SDV 한다더니 업데이트로 피카츄 테마 만들었어.",
+      "audio": "audio/09.wav"
+    },
+    {
+      "id": 10,
+      "narration": "그걸 2만 9,900원 따로 받고 팔아.",
+      "audio": "audio/10.wav"
+    },
+    {
+      "id": 11,
+      "narration": "차 바꾸면 또 사야 되고. 참 한심하지.",
+      "audio": "audio/11.wav"
+    },
+    {
+      "id": 12,
+      "narration": "내 생각엔 피카츄로 옵션질하는 건 현대뿐이야.",
+      "audio": "audio/12.wav"
+    },
+    {
+      "id": 13,
+      "narration": "벤츠, BMW, 볼보, 아우디, 포르쉐도 다 구석에 찌그러져 있어.",
+      "audio": "audio/13.wav"
+    },
+    {
+      "id": 14,
+      "narration": "중국차도, 현대, 기아도 마찬가지고.",
+      "audio": "audio/14.wav"
+    },
+    {
+      "id": 15,
+      "narration": "내 생각엔 현대랑 테슬라 기술 격차는 10년 이상이야.",
+      "audio": "audio/15.wav"
+    },
+    {
+      "id": 16,
+      "narration": "이게 바로 기술의 초격차야.",
+      "audio": "audio/16.wav"
+    },
+    {
+      "id": 17,
+      "narration": "정의선 회장은 급하게 자율주행 따라가려고 준비 중이잖아.",
+      "audio": "audio/17.wav"
+    },
+    {
+      "id": 18,
+      "narration": "근데 머스크한테 엉덩이를 뻥 차인 격이지.",
+      "audio": "audio/18.wav"
+    },
+    {
+      "id": 19,
+      "narration": "의선이 형 진짜 족됐다.",
+      "audio": "audio/19.wav"
+    },
+    {
+      "id": 20,
+      "narration": "어떡하냐, 피박에 쌍박이다.",
+      "audio": "audio/20.wav"
+    },
+    {
+      "id": 21,
+      "narration": "멀리 안 나갈게.",
+      "audio": "audio/21.wav"
+    },
+    {
+      "id": 22,
+      "narration": "의선이 형, 빠이 짜이찌엔.",
+      "audio": "audio/22.wav"
+    }
+  ]
+}

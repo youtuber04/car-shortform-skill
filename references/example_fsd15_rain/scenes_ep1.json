@@ -1,0 +1,154 @@
+{
+ "voice": "Charon",
+ "tts_engine": "voxcpm2",
+ "title": [
+  "폭우 속 FSD 15 리얼리티 뷰",
+  "눈엔 안 보여도 화면엔 다 보인다"
+ ],
+ "pronounce": {
+  "FSD 15": "에프에스디 십오",
+  "FSD": "에프에스디",
+  "GTA6": "지티에이 식스",
+  "GTA": "지티에이",
+  "25배": "이십오 배",
+  "2만 9,900원": "이만 구천구백 원",
+  "10년": "십 년",
+  "SDV": "에스디브이",
+  "AI4": "에이아이 포"
+ },
+ "emph": [],
+ "ctx": {},
+ "ending": "headgrab",
+ "scenes": [
+  {
+   "id": 1,
+   "narration": "비 오는 밤, FSD 15 리얼리티 뷰 켜 봤어?",
+   "audio": "audio/01.wav"
+  },
+  {
+   "id": 2,
+   "narration": "앞 유리에 빗물이 쏟아져서 눈으로는 거의 안 보여.",
+   "audio": "audio/02.wav"
+  },
+  {
+   "id": 3,
+   "narration": "근데 화면을 봐.",
+   "audio": "audio/03.wav"
+  },
+  {
+   "id": 4,
+   "narration": "앞차, 옆 차, 차선까지 GTA6처럼 또렷하게 그려져.",
+   "audio": "audio/04.wav"
+  },
+  {
+   "id": 5,
+   "narration": "카메라 시야가 가려졌다는 경고가 떠도,",
+   "audio": "audio/05.wav"
+  },
+  {
+   "id": 6,
+   "narration": "리얼리티 뷰는 주변 차를 계속 따라가.",
+   "audio": "audio/06.wav"
+  },
+  {
+   "id": 7,
+   "narration": "파란 주행 경로도 흔들림 없이 이어지고.",
+   "audio": "audio/07.wav"
+  },
+  {
+   "id": 8,
+   "narration": "사람 눈보다 차가 더 잘 보는 거야.",
+   "audio": "audio/08.wav"
+  },
+  {
+   "id": 9,
+   "narration": "테슬라 발표로는 위험한 순간 대처가 25배 좋아졌대.",
+   "audio": "audio/09.wav"
+  },
+  {
+   "id": 10,
+   "narration": "이게 다 카메라 영상만으로 그려 낸 화면이야.",
+   "audio": "audio/10.wav"
+  },
+  {
+   "id": 11,
+   "narration": "비가 세게 올수록 사람 운전자는 더 긴장하잖아.",
+   "audio": "audio/11.wav"
+  },
+  {
+   "id": 12,
+   "narration": "와이퍼가 바쁘게 움직여도 화면 속 도로는 차분해.",
+   "audio": "audio/12.wav"
+  },
+  {
+   "id": 13,
+   "narration": "신호등, 횡단보도까지 실제 모습 그대로 보여.",
+   "audio": "audio/13.wav"
+  },
+  {
+   "id": 14,
+   "narration": "그럼 현대는 비 올 때 뭘 보여 줄까?",
+   "audio": "audio/14.wav"
+  },
+  {
+   "id": 15,
+   "narration": "SDV 한다더니 업데이트로 나온 건 피카츄 테마야.",
+   "audio": "audio/15.wav"
+  },
+  {
+   "id": 16,
+   "narration": "그것도 2만 9,900원 따로 받고 팔지.",
+   "audio": "audio/16.wav"
+  },
+  {
+   "id": 17,
+   "narration": "내 생각엔 이건 기술이 아니라 옵션 장사야.",
+   "audio": "audio/17.wav"
+  },
+  {
+   "id": 18,
+   "narration": "현대도 자율주행 한다고 말은 하지만,",
+   "audio": "audio/18.wav"
+  },
+  {
+   "id": 19,
+   "narration": "아직 이런 화면은 보여 준 적이 없어.",
+   "audio": "audio/19.wav"
+  },
+  {
+   "id": 20,
+   "narration": "비 오는 밤, 한쪽은 GTA6급 화면,",
+   "audio": "audio/20.wav"
+  },
+  {
+   "id": 21,
+   "narration": "한쪽은 화면에 피카츄.",
+   "audio": "audio/21.wav"
+  },
+  {
+   "id": 22,
+   "narration": "내 생각엔 기술 격차가 10년 이상이야.",
+   "audio": "audio/22.wav"
+  },
+  {
+   "id": 23,
+   "narration": "이 화면 보고 현대 본사는 난리 났겠지.",
+   "audio": "audio/23.wav"
+  },
+  {
+   "id": 24,
+   "narration": "정의선 회장, 머리 싸매고 있을걸?",
+   "audio": "audio/24.wav"
+  },
+  {
+   "id": 25,
+   "narration": "의선이 형, 이건 못 따라가.",
+   "audio": "audio/25.wav"
+  },
+  {
+   "id": 26,
+   "narration": "좋아요 누르고 가.",
+   "audio": "audio/26.wav"
+  }
+ ]
+}

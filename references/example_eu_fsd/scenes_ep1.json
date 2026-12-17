@@ -1,0 +1,151 @@
+{
+ "voice": "Charon",
+ "tts_engine": "vox",
+ "title": [
+  "유럽 27개국 중 15개국 찬성",
+  "테슬라 FSD 유럽 전역 승인!"
+ ],
+ "pronounce": {
+  "FSD": "에프에스디",
+  "EU": "이유",
+  "12월 15일": "십이월 십오일",
+  "27개국": "이십칠 개국",
+  "15개국": "십오 개국",
+  "50%": "오십 퍼센트",
+  "10%": "십 퍼센트",
+  "12개": "열두 개",
+  "4월": "사월",
+  "모델 3": "모델 쓰리",
+  "18만 대": "십팔만 대",
+  "레벨 2": "레벨 투"
+ },
+ "emph": [],
+ "ctx": {},
+ "scenes": [
+  {
+   "id": 1,
+   "narration": "유럽에서 테슬라 FSD가 드디어 통과됐어.",
+   "audio": "audio/01.wav"
+  },
+  {
+   "id": 2,
+   "narration": "12월 15일 EU 회원국 표결에서 가결된 거야.",
+   "audio": "audio/02.wav"
+  },
+  {
+   "id": 3,
+   "narration": "27개국 중에 15개국이 찬성했어.",
+   "audio": "audio/03.wav"
+  },
+  {
+   "id": 4,
+   "narration": "독일이랑 프랑스도 찬성 쪽에 섰고.",
+   "audio": "audio/04.wav"
+  },
+  {
+   "id": 5,
+   "narration": "유럽에선 이름이 '테슬라 어시스티드 드라이빙'이야.",
+   "audio": "audio/05.wav"
+  },
+  {
+   "id": 6,
+   "narration": "내용은 운전자가 지켜보는 감독형 FSD 그대로고.",
+   "audio": "audio/06.wav"
+  },
+  {
+   "id": 7,
+   "narration": "지금까진 나라마다 따로 허락을 받아야 했어.",
+   "audio": "audio/07.wav"
+  },
+  {
+   "id": 8,
+   "narration": "4월에 네덜란드가 처음 임시 승인을 내줬고,",
+   "audio": "audio/08.wav"
+  },
+  {
+   "id": 9,
+   "narration": "그 뒤로 벨기에, 이탈리아 같은 12개 나라가 따라왔지.",
+   "audio": "audio/09.wav"
+  },
+  {
+   "id": 10,
+   "narration": "이번 표결로 유럽 전체가 하나의 기준으로 묶이는 거야.",
+   "audio": "audio/10.wav"
+  },
+  {
+   "id": 11,
+   "narration": "그사이 테슬라도 한발 물러섰어.",
+   "audio": "audio/11.wav"
+  },
+  {
+   "id": 12,
+   "narration": "제한 속도보다 더 달릴 수 있는 여유를 50%에서 10%로 확 줄였거든.",
+   "audio": "audio/12.wav"
+  },
+  {
+   "id": 13,
+   "narration": "운전자가 계속 지켜봐야 하는 레벨 2라는 것도 그대로고.",
+   "audio": "audio/13.wav"
+  },
+  {
+   "id": 14,
+   "narration": "다만 바로 켜지는 건 아니야.",
+   "audio": "audio/14.wav"
+  },
+  {
+   "id": 15,
+   "narration": "EU 집행위원회가 시행 결정을 내야 배포가 시작돼.",
+   "audio": "audio/15.wav"
+  },
+  {
+   "id": 16,
+   "narration": "날짜는 아직 안 나왔어.",
+   "audio": "audio/16.wav"
+  },
+  {
+   "id": 17,
+   "narration": "그런데 재밌는 게 있어.",
+   "audio": "audio/17.wav"
+  },
+  {
+   "id": 18,
+   "narration": "유럽에서 파는 모델 3도 중국 상하이 공장에서 만든 차라는 거야.",
+   "audio": "audio/18.wav"
+  },
+  {
+   "id": 19,
+   "narration": "중국에서도, 유럽에서도 되는 그 차가,",
+   "audio": "audio/19.wav"
+  },
+  {
+   "id": 20,
+   "narration": "한국에선 아직 안 돼.",
+   "audio": "audio/20.wav"
+  },
+  {
+   "id": 21,
+   "narration": "한국 테슬라 18만 대 넘게가 중국산이라 FSD를 못 쓰고 있거든.",
+   "audio": "audio/21.wav"
+  },
+  {
+   "id": 22,
+   "narration": "국토부는 아직도 서류만 보고 있고.",
+   "audio": "audio/22.wav"
+  },
+  {
+   "id": 23,
+   "narration": "내 생각엔 이제 한국만 남은 거야.",
+   "audio": "audio/23.wav"
+  },
+  {
+   "id": 24,
+   "narration": "의선이 형, 이제 진짜 정신 차려야 해.",
+   "audio": "audio/24.wav"
+  },
+  {
+   "id": 25,
+   "narration": "좋아요 누르고 가.",
+   "audio": "audio/25.wav"
+  }
+ ]
+}

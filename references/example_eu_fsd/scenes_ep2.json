@@ -1,0 +1,165 @@
+{
+ "voice": "Charon",
+ "tts_engine": "vox",
+ "title": [
+  "테슬라가 유럽 승인 받으려고",
+  "바꾼 3가지, 한국은?"
+ ],
+ "pronounce": {
+  "FSD": "에프에스디",
+  "EU": "이유",
+  "27개국": "이십칠 개국",
+  "15개국": "십오 개국",
+  "50%": "오십 퍼센트",
+  "10%": "십 퍼센트",
+  "0%": "영 퍼센트",
+  "65%": "육십오 퍼센트",
+  "12개": "열두 개",
+  "4월": "사월",
+  "레벨 2": "레벨 투"
+ },
+ "emph": [],
+ "ctx": {},
+ "scenes": [
+  {
+   "id": 1,
+   "narration": "테슬라가 유럽 FSD 승인을 받아 냈어.",
+   "audio": "audio/01.wav"
+  },
+  {
+   "id": 2,
+   "narration": "그런데 그냥 받은 게 아니야.",
+   "audio": "audio/02.wav"
+  },
+  {
+   "id": 3,
+   "narration": "승인 받으려고 바꾼 게 세 가지나 있거든.",
+   "audio": "audio/03.wav"
+  },
+  {
+   "id": 4,
+   "narration": "첫째, 이름부터 바꿨어.",
+   "audio": "audio/04.wav"
+  },
+  {
+   "id": 5,
+   "narration": "FSD라는 이름을 버리고 '테슬라 어시스티드 드라이빙'으로 갔지.",
+   "audio": "audio/05.wav"
+  },
+  {
+   "id": 6,
+   "narration": "완전 자율주행처럼 들리면 안 된다는 거야.",
+   "audio": "audio/06.wav"
+  },
+  {
+   "id": 7,
+   "narration": "둘째, 속도 여유를 확 줄였어.",
+   "audio": "audio/07.wav"
+  },
+  {
+   "id": 8,
+   "narration": "제한 속도보다 50%까지 더 달릴 수 있던 걸 10%로 낮췄거든.",
+   "audio": "audio/08.wav"
+  },
+  {
+   "id": 9,
+   "narration": "시동 걸 때마다 0%로 돌아가게 바꿨고.",
+   "audio": "audio/09.wav"
+  },
+  {
+   "id": 10,
+   "narration": "이 두 가지는 독일이 찬성 조건으로 내건 거야.",
+   "audio": "audio/10.wav"
+  },
+  {
+   "id": 11,
+   "narration": "셋째, 운전자가 계속 지켜보는 감독형 그대로 갔어.",
+   "audio": "audio/11.wav"
+  },
+  {
+   "id": 12,
+   "narration": "레벨 2, 사고 나면 책임은 운전자야.",
+   "audio": "audio/12.wav"
+  },
+  {
+   "id": 13,
+   "narration": "이렇게 몸을 낮추고 나서야 표결을 통과한 거지.",
+   "audio": "audio/13.wav"
+  },
+  {
+   "id": 14,
+   "narration": "사실 표결은 아슬아슬했어.",
+   "audio": "audio/14.wav"
+  },
+  {
+   "id": 15,
+   "narration": "27개국 중 15개국 이상, 인구로는 65% 이상이 찬성해야 했거든.",
+   "audio": "audio/15.wav"
+  },
+  {
+   "id": 16,
+   "narration": "결과는 딱 15개국 찬성.",
+   "audio": "audio/16.wav"
+  },
+  {
+   "id": 17,
+   "narration": "스웨덴은 속도 기능 때문에 반대하자고까지 했었어.",
+   "audio": "audio/17.wav"
+  },
+  {
+   "id": 18,
+   "narration": "떨어졌으면 이미 쓰던 나라들 승인까지 흔들릴 수 있었대.",
+   "audio": "audio/18.wav"
+  },
+  {
+   "id": 19,
+   "narration": "4월 네덜란드 첫 승인 뒤로 12개 나라가 쓰고 있었거든.",
+   "audio": "audio/19.wav"
+  },
+  {
+   "id": 20,
+   "narration": "이제 남은 건 EU 집행위원회 시행 결정뿐이야.",
+   "audio": "audio/20.wav"
+  },
+  {
+   "id": 21,
+   "narration": "그게 나오면 유럽 전역에 배포가 시작돼.",
+   "audio": "audio/21.wav"
+  },
+  {
+   "id": 22,
+   "narration": "테슬라는 유럽 기준에 맞춰서 바꿀 건 다 바꿨어.",
+   "audio": "audio/22.wav"
+  },
+  {
+   "id": 23,
+   "narration": "그럼 한국은?",
+   "audio": "audio/23.wav"
+  },
+  {
+   "id": 24,
+   "narration": "국토부는 보완 자료만 받고 아직 결론을 안 냈어.",
+   "audio": "audio/24.wav"
+  },
+  {
+   "id": 25,
+   "narration": "기준이 뭔지라도 분명히 알려 줘야 맞추든가 하지.",
+   "audio": "audio/25.wav"
+  },
+  {
+   "id": 26,
+   "narration": "내 생각엔 한국만 기준도 없이 시간 끌고 있는 거야.",
+   "audio": "audio/26.wav"
+  },
+  {
+   "id": 27,
+   "narration": "의선이 형, 유럽도 열렸다.",
+   "audio": "audio/27.wav"
+  },
+  {
+   "id": 28,
+   "narration": "좋아요 누르고 가.",
+   "audio": "audio/28.wav"
+  }
+ ]
+}
